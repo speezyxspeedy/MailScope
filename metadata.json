@@ -1,0 +1,6 @@
+{
+  "name": "MailScope",
+  "description": "Email domain authentication and DNS security auditor for SPF, DKIM, DMARC, MX, and DNS resolution consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
